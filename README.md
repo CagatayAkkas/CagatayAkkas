@@ -59,12 +59,12 @@
   <summary><h2>📸 My Latest YouTube Videos</h2></summary>
 
 <!-- BEGIN YOUTUBE-CARDS -->
+[![Hiçbir Şeye Sahip Olmayacaksın!](https://ytcards.demolab.com/?id=iKzzByq9zh8&title=Hi%C3%A7bir+%C5%9Eeye+Sahip+Olmayacaks%C4%B1n%21&lang=en&timestamp=1798644626&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Hiçbir Şeye Sahip Olmayacaksın!")](https://www.youtube.com/shorts/iKzzByq9zh8)
 [![Paranın Kölesi Olma!](https://ytcards.demolab.com/?id=qeTqpMsbJf8&title=Paran%C4%B1n+K%C3%B6lesi+Olma%21&lang=en&timestamp=1798558218&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Paranın Kölesi Olma!")](https://www.youtube.com/shorts/qeTqpMsbJf8)
 [![Zincire Vurulmak Üzeresin!](https://ytcards.demolab.com/?id=gSxQdZ6jC0E&title=Zincire+Vurulmak+%C3%9Czeresin%21&lang=en&timestamp=1798471813&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Zincire Vurulmak Üzeresin!")](https://www.youtube.com/shorts/gSxQdZ6jC0E)
 [![Yapay Zekaya Karşı Son Savaş Yaklaşıyor!](https://ytcards.demolab.com/?id=ivNWB_Oz4Eo&title=Yapay+Zekaya+Kar%C5%9F%C4%B1+Son+Sava%C5%9F+Yakla%C5%9F%C4%B1yor%21&lang=en&timestamp=1798390831&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Yapay Zekaya Karşı Son Savaş Yaklaşıyor!")](https://www.youtube.com/shorts/ivNWB_Oz4Eo)
 [![Yapay Zekaya Karşı Son Savaş Yaklaşıyor - Gelecek Tahminlerim ve Kırılma Anına Hazırlık!](https://ytcards.demolab.com/?id=dAinbI_InDc&title=Yapay+Zekaya+Kar%C5%9F%C4%B1+Son+Sava%C5%9F+Yakla%C5%9F%C4%B1yor+-+Gelecek+Tahminlerim+ve+K%C4%B1r%C4%B1lma+An%C4%B1na+Haz%C4%B1rl%C4%B1k%21&lang=en&timestamp=1798353025&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Yapay Zekaya Karşı Son Savaş Yaklaşıyor - Gelecek Tahminlerim ve Kırılma Anına Hazırlık!")](https://www.youtube.com/watch?v=dAinbI_InDc)
 [![Sen Olmazsan Ne Olur?](https://ytcards.demolab.com/?id=PZEJYFwPxbE&title=Sen+Olmazsan+Ne+Olur%3F&lang=en&timestamp=1785510000&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Sen Olmazsan Ne Olur?")](https://www.youtube.com/shorts/PZEJYFwPxbE)
-[![Diploma Şart Mı?](https://ytcards.demolab.com/?id=_kxX0WgcdT8&title=Diploma+%C5%9Eart+M%C4%B1%3F&lang=en&timestamp=1785423614&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5 "Diploma Şart Mı?")](https://www.youtube.com/shorts/_kxX0WgcdT8)
 <!-- END YOUTUBE-CARDS -->
 
 
